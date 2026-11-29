@@ -1,8 +1,0 @@
-{
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "https://현재_발급된_터널_주소/$1"
-    }
-  ]
-}
