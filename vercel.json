@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://방금복사한주소.trycloudflare.com/$1"
+    }
+  ]
+}
