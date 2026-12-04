@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://efficiently-circulation-motorcycles-descending.trycloudflare.com/$1"
+      "destination": "https://serves-parliamentary-raw-nam.trycloudflare.com"
     }
   ]
 }
